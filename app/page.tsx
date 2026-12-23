@@ -1,38 +1,41 @@
-import { EventDetails } from '@/components/event-details'
+import type { Metadata } from 'next'
 
-export default function Page() {
+export const metadata: Metadata = {
+  title: 'Zain Basit — Cloud Engineer',
+  description:
+    'Cloud Engineer specializing in cloud infrastructure, virtualization, AI integration, and enterprise technology solutions.',
+}
+
+const linkedInUrl = 'https://linkedin.com/in/zainbasit'
+
+export default function CallingCardPage() {
   return (
-    <main className="flex min-h-dvh flex-col">
-      <header className="bg-primary text-primary-foreground">
-        <div className="mx-auto flex w-full max-w-4xl flex-col gap-10 px-6 py-16 md:py-24">
-          <div className="flex items-center gap-3">
-            <span className="flex size-10 items-center justify-center rounded-full bg-primary-foreground text-lg font-bold text-primary">
-              T
-            </span>
-            <span className="text-sm font-medium uppercase tracking-widest">Times Square, NYC</span>
-          </div>
-          <div className="flex flex-col gap-4">
-            <h1 className="text-balance text-6xl font-bold tracking-tight md:text-8xl">Timesquare</h1>
-            <p className="text-pretty text-xl leading-relaxed md:text-2xl">
-              <time dateTime="2027-12-01">December 1, 2027</time>
-              {' · For New Yorkers'}
-            </p>
+    <main className="flex min-h-svh items-center justify-center bg-background px-6 py-16">
+      <article className="flex w-full max-w-xl flex-col overflow-hidden rounded-lg border border-border bg-card text-card-foreground shadow-sm">
+        <div aria-hidden="true" className="h-3 bg-primary" />
+        <div className="flex flex-col gap-8 p-8 sm:p-12">
+          <header className="flex flex-col gap-2">
+            <h1 className="text-balance text-4xl font-bold tracking-tight sm:text-5xl">Zain Basit</h1>
+            <p className="text-lg font-semibold uppercase tracking-wider text-primary">Cloud Engineer</p>
+          </header>
+          <p className="text-pretty text-base leading-relaxed text-muted-foreground">
+            Cloud Engineer specializing in cloud infrastructure, virtualization, AI integration, and enterprise
+            technology solutions.
+          </p>
+          <div className="flex flex-col gap-2 border-t border-border pt-6">
+            <span className="text-sm font-medium uppercase tracking-wider text-muted-foreground">Reach me</span>
+            <a
+              href={linkedInUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-fit text-lg font-semibold text-primary underline-offset-4 hover:underline focus-visible:underline focus-visible:outline-none"
+            >
+              linkedin.com/in/zainbasit
+              <span className="sr-only"> (opens in a new tab)</span>
+            </a>
           </div>
         </div>
-      </header>
-
-      <section aria-labelledby="details-heading" className="mx-auto w-full max-w-4xl px-6 py-16">
-        <h2 id="details-heading" className="sr-only">
-          Event details
-        </h2>
-        <EventDetails />
-      </section>
-
-      <footer className="mt-auto border-t border-border">
-        <p className="mx-auto w-full max-w-4xl px-6 py-6 text-sm text-muted-foreground">
-          {'Timesquare — 12/01/2027 — Times Square, NYC'}
-        </p>
-      </footer>
+      </article>
     </main>
   )
 }
