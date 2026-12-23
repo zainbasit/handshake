@@ -6,8 +6,9 @@ import './globals.css'
 const inter = Inter({ subsets: ['latin'], variable: '--font-inter' })
 
 export const metadata: Metadata = {
-  title: 'Timesquare — December 1, 2027 — Times Square, NYC',
-  description: 'Timesquare, for New Yorkers. December 1, 2027 in Times Square, NYC. No sign-up needed.',
+  title: 'Zain Basit — Cloud Engineer',
+  description:
+    'Cloud Engineer specializing in cloud infrastructure, virtualization, AI integration, and enterprise technology solutions.',
   generator: 'v0.app',
   icons: {
     icon: [
