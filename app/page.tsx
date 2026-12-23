@@ -7,6 +7,7 @@ export const metadata: Metadata = {
 }
 
 const linkedInUrl = 'https://linkedin.com/in/zainbasit'
+const gitHubUrl = 'https://github.com/zainbasit'
 
 export default function CallingCardPage() {
   return (
@@ -16,7 +17,17 @@ export default function CallingCardPage() {
         <div className="flex flex-col gap-8 p-8 sm:p-12">
           <header className="flex flex-col gap-2">
             <h1 className="text-balance text-4xl font-bold tracking-tight sm:text-5xl">Zain Basit</h1>
-            <p className="text-base leading-relaxed text-muted-foreground">Now on GitHub</p>
+            <p className="text-base leading-relaxed text-muted-foreground">
+              <a
+                href={gitHubUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline underline-offset-4 hover:text-foreground focus-visible:text-foreground focus-visible:outline-none"
+              >
+                Now on GitHub
+                <span className="sr-only"> (opens in a new tab)</span>
+              </a>
+            </p>
             <p className="text-lg font-semibold uppercase tracking-wider text-primary">Cloud Engineer</p>
           </header>
           <p className="text-pretty text-base leading-relaxed text-muted-foreground">
